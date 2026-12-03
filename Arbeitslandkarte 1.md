@@ -15,6 +15,7 @@ _Was machst Du eigentlich den ganzen Tag? Nicht laut Stellenbeschreibung, sonder
     Produktdokumentationen für:<br>
         ProcessCenter (OrderManagement, Tasks)<br>
         Command<br>
+    
 > - Wie viel Zeit geht ungefähr dafür drauf (grob in %)?
 > - Wie oft fällt die Aufgabe an (täglich / wöchentlich / ad hoc)?
 > - Wer will das Ergebnis haben?
